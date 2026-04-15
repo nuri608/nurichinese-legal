@@ -1,0 +1,14 @@
+title: nurichinese Legal Documents
+description: Privacy policies for nurichinese — Chinese learning app
+theme: jekyll-theme-cayman
+show_downloads: false
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: true
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
